@@ -1,6 +1,6 @@
 |#|Title|
 |---|---|
-| 1|[Two Sum](Two Sum) |
+| 1|[Two Sum](Two Sum.md) |
 |7|[Reverse Integer](#2) |
 |9|Palindrome Number|
 |13|Roman to Integer|
